@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="Content-Type" content="text/html;charset=UTF-8" />
+    <title>Weather</title>
+    <link rel="stylesheet" href="./css/all.min.css" />
+    <link rel="stylesheet" href="./css/bootstrap.min.css" />
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+  <body>
+    <div class="app">
+
+      <!-- Start Navbar -->
+      <nav class="navbar navbar-expand-lg my-navbar">
+        <div class="container">
+          <a class="navbar-brand" href="#">
+            <img src="./images/logo@2x.png" alt="logo image" />
+            <div>
+              <h1>Weather</h1>
+              <small>tagline goes here</small>
+            </div>
+          </a>
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarSupportedContent"
+            aria-controls="navbarSupportedContent"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+              <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="#">Home</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#">News</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#">Live cameras</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#">Photos</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="contact.html">Contact</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+      <!-- End Navbar -->
+
+      <!-- Start Form -->
+      <div class="form">
+        <div class="container">
+          <div class="form-content">
+            <input
+              type="text"
+              placeholder="Find Your Location ..."
+              id="search-input"
+            />
+            <button class="button">Find</button>
+          </div>
+        </div>
+      </div>
+      <!-- End Form -->
+
+      <!-- Start Weather Card -->
+      <div class="weather-cards">
+        <div class="container">
+          <div class="row" id="row-data"></div>
+        </div>
+      </div>
+      <!-- End Weather Card -->
+
+      <!-- Start Footer -->
+      <footer>
+        <div class="container">
+          <div class="row content">
+            <div class="col-lg-9">
+              <div class="field">
+                <input
+                  type="text"
+                  placeholder="Enter Your Email To Subscribe..."
+                />
+                <button>Subscribe</button>
+              </div>
+            </div>
+
+            <div class="col-lg-3">
+              <div class="social">
+                <span><i class="fa-brands fa-facebook-f"></i></span>
+                <span><i class="fa-brands fa-twitter"></i></span>
+                <span><i class="fa-brands fa-google-plus-g"></i></span>
+                <span><i class="fa-brands fa-pinterest"></i></span>
+              </div>
+            </div>
+          </div>
+
+          <p class="copy-right">
+            Copyright 2014 Company name. Designed by Themezy. All rights
+            reserved
+          </p>
+        </div>
+      </footer>
+      <!-- End Footer -->
+    </div>
+
+    <script src="./js/bootstrap.bundle.min.js"></script>
+    <script src="./js/main.js"></script>
+  </body>
+</html>
